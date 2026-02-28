@@ -1,0 +1,21 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #F18EE7;
+}
+canvas {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+p {
+    font-family: Impact, Haettenschweiler, "Franklin Gothic Bold", "Arial Black", sans-serif;
+    text-align: center;
+    font-size: x-large;
+}
+h1 {
+    font-family: Impact, Haettenschweiler, "Franklin Gothic Bold", "Arial Black", sans-serif;
+    text-align: center;
+    font-size: xx-large;
+    font-weight: normal;
+}
